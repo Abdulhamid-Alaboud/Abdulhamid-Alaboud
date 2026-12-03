@@ -11,7 +11,7 @@
 
 ### 👨‍💻 About Me
 - 🎓 **B.S. in Computer Science** — **Jazan University** (**Jan 2027 · Accelerated Graduation**).
-- ⚡ **Edge AI & Computer Vision:** Deployed **FP32 ONNX YOLOv11n (10.12 MiB)** achieving **95.82% mAP@50** at **34.58 ms CPU latency (~28.9 FPS — 10.8× faster than D-FINE-N)** on an offline-first Android ADAS platform.
+- ⚡ **Edge AI & Computer Vision:** Deployed **FP32 ONNX YOLOv11n (10.12 MiB)** achieving **95.82% mAP@50** within a **< 150 ms real-time budget (~95 ms on-device — 10.8× faster than D-FINE-N)** on an offline-first Android ADAS platform.
 - 📊 **Data Science & Machine Learning:** Built a two-stage clinical ML pipeline (**Logistic Regression + Random Forest**) achieving **99.7% overall accuracy** alongside statistical EDA, SMOTE balancing, and feature engineering.
 - 🏆 **Verified Credentials:** **DeepLearning.AI TensorFlow Developer** certified + **Cisco Data Science Essentials** & **Python Essentials 2**.
 - 🎯 Targeting **AI/ML Engineering, Data Science, and Graduate Development Program (GDP)** roles in the **Eastern Province** and **Riyadh**.
@@ -32,7 +32,7 @@
 ### 🌟 Featured Technical Projects
 
 #### 🚗 [VISION: Offline-First Edge AI ADAS & Hazard Detection](https://github.com/Abdulhamid-Alaboud/vision-adas-edge-ai)
-- **Real-Time Edge Inference:** Deployed **FP32 ONNX YOLOv11n (10.12 MiB)** achieving **95.82% mAP@50** (97.17% Precision, 93.05% Recall) at **34.58 ms CPU latency (~28.9 FPS — 10.8× faster than D-FINE-N)**.
+- **Real-Time Edge Inference:** Deployed **FP32 ONNX YOLOv11n (10.12 MiB)** achieving **95.82% mAP@50** (97.17% Precision, 93.05% Recall) within a **< 150 ms real-time budget (~95 ms on-device — 10.8× faster than D-FINE-N)**.
 - **Dataset & Benchmarking:** Leak-free **8,842-image** Arabic road dataset (12,203 annotations; 884 unseen test images), benchmarking YOLOv11n, YOLO26n (INT8), D-FINE-N, and RT-DETRv2-S under strict CPU budgets.
 - **Multi-Stage Verification & Mobile Delivery:** Expanded 14 CNN classes to **20 hazard classes** via **Google ML Kit OCR**, **Bayesian HSV/edge filtering**, and **2-of-3 temporal consensus** in an offline-first Android app (**Kotlin, Jetpack Compose, CameraX, SQLite, 12/12 passing JVM unit tests**).
 
